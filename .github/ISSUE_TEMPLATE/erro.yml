@@ -1,0 +1,24 @@
+name: Relatar um erro
+description: Descreva uma falha do aplicativo ou uma divergência no catálogo.
+title: "[Erro] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este canal é público.** Não anexe arquivos. Remova nomes, contatos, placas, números de chassi e dados privados antes de publicar.
+  - type: textarea
+    id: relato
+    attributes:
+      label: Descrição
+      description: Cole aqui o texto preparado no Helper ou escreva seu relato.
+      placeholder: "O que você fez, o que aconteceu e qual era o resultado esperado?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Revisei o conteúdo e entendo que este relato ficará público.
+          required: true
