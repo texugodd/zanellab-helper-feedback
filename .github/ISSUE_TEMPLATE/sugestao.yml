@@ -1,0 +1,24 @@
+name: Sugerir uma melhoria
+description: Conte o que facilitaria o trabalho na oficina.
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este canal é público.** Não anexe arquivos. Remova nomes, contatos, placas, números de chassi e dados privados antes de publicar.
+  - type: textarea
+    id: relato
+    attributes:
+      label: Descrição
+      description: Cole aqui o texto preparado no Helper ou escreva seu relato.
+      placeholder: "O que você quer melhorar e como essa mudança ajudaria?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: Privacidade
+      options:
+        - label: Revisei o conteúdo e entendo que este relato ficará público.
+          required: true
